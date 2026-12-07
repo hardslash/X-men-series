@@ -1,0 +1,6 @@
+{
+  "name": "Cyclops: Optic Force & Command",
+  "description": "An interactive comic-book explainer detailing Scott Summers's ruby-quartz optic blasts, spatial geometry mastery, and X-Men field leadership.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Antonio", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F3E9;
+    color: #14171F;
+  }
+
+  h1, h2, h3, .font-comic-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Authentic comic book panel framing & Ben-Day halftone print textures */
+.comic-panel {
+  background-color: #FFFFFF;
+  border: 2.5px solid #14171F;
+  box-shadow: 5px 5px 0px #14171F;
+}
+
+.comic-panel-dark {
+  background-color: #122340;
+  border: 2.5px solid #14171F;
+  box-shadow: 5px 5px 0px #14171F;
+}
+
+.comic-caption {
+  background-color: #FEF08A;
+  border: 2px solid #14171F;
+  box-shadow: 3px 3px 0px #14171F;
+  color: #14171F;
+}
+
+.comic-btn {
+  border: 2px solid #14171F;
+  box-shadow: 3px 3px 0px #14171F;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+.comic-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #14171F;
+}
+
+.comic-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #14171F;
+}
+
+.halftone-paper {
+  background-image: radial-gradient(rgba(20, 23, 31, 0.065) 1px, transparent 1px);
+  background-size: 10px 10px;
+}
+
+.halftone-crimson {
+  background-image: radial-gradient(rgba(217, 35, 35, 0.14) 1.25px, transparent 1.25px);
+  background-size: 8px 8px;
+}
+
+.halftone-navy {
+  background-image: radial-gradient(rgba(244, 180, 26, 0.12) 1px, transparent 1px);
+  background-size: 10px 10px;
+}
+
+/* Custom range slider for comic visor controls */
+input[type="range"].comic-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  background: #E7E0D0;
+  border: 2px solid #14171F;
+  cursor: pointer;
+}
+
+input[type="range"].comic-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  background: #D92323;
+  border: 2.5px solid #14171F;
+  box-shadow: 2px 2px 0px #14171F;
+  cursor: pointer;
+}
+
+input[type="range"].comic-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 0;
+  background: #D92323;
+  border: 2.5px solid #14171F;
+  box-shadow: 2px 2px 0px #14171F;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
